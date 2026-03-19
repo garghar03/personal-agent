@@ -38,3 +38,8 @@ wheels/
 # OS
 .DS_Store
 Thumbs.db
+
+
+# Log files
+*.log
+logs/
